@@ -38,4 +38,5 @@ else
     MSG="$FECHA INFO $HOST Recursos estables (Disco: ${USO_DISCO}%, RAM: ${RAM_USADA}%)"
     echo "$MSG" >> "$LOG_CENTRAL"
     echo "✅ Estado saludable registrado en $LOG_CENTRAL"
+    
 fi
